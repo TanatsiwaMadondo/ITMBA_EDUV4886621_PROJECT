@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Trip_Buddy_EDUV4886621">
+        
+        <!-- Splash Screen -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login/Registration -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+        <!-- Main Dashboard -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+        <!-- Trip Planning -->
+        <activity
+            android:name=".TripPlanningActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+        <!-- Budget Calculator -->
+        <activity
+            android:name=".BudgetActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+        <!-- Budget Summary -->
+        <activity
+            android:name=".BudgetSummaryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+        <!-- Memories -->
+        <activity
+            android:name=".MemoriesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+        <!-- Gallery -->
+        <activity
+            android:name=".GalleryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+        <!-- Full Screen Image -->
+        <activity
+            android:name=".FullScreenImageActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621.FullScreen" />
+
+        <!-- Settings -->
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+        <!-- Memory Creation -->
+        <activity
+            android:name=".CreateMemoryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Trip_Buddy_EDUV4886621" />
+
+    </application>
+
+</manifest>
